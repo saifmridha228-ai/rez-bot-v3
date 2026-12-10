@@ -84,9 +84,9 @@ Watch the full setup and usage tutorial on YouTube by clicking the thumbnail bel
 
 <div align="center">
 
-### 𝙎𝙐𝙈𝙊𝙉 • سُمون
+### 𝗙𝗔𝗛𝗔𝗗 • فهد
 
-**Ahmed Sumon**
+**Fahad Mridha**
 
 **Bot Owner & Developer**
 
