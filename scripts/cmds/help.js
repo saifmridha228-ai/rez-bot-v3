@@ -7,7 +7,7 @@ module.exports = {
     name: "help",
     aliases: ["menu", "commands"],
     version: "7.0",
-    author: "Sumon",
+    author: "Fahad",
     shortDescription: "Show all commands",
     longDescription: "Show all available commands in a stylish category menu",
     category: "system",
@@ -163,7 +163,7 @@ module.exports = {
     // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     let msg =
 `╭━━━━━━━━━━━━━━━━━━━━━━╮
-┃   👑 𝐒𝐔𝐌𝐎𝐍 𝐁𝐎𝐓 𝐌𝐄𝐍𝐔
+┃   👑 𝐀𝐙𝐘𝐗 𝐑𝐄𝐙 𝐁𝐎𝐓 𝐌𝐄𝐍𝐔
 ╰━━━━━━━━━━━━━━━━━━━━━━╯
 
 ┏━━━━━━━━━━━━━━━━━━━━━━┓
@@ -208,7 +208,7 @@ module.exports = {
 ➤ ${prefix}help ai
 
 ━━━━━━━━━━━━━━━━━━━━━━
-👑 𝐒IZU 𝐁𝐎𝐓
+👑 𝐈𝐒𝐇𝐔𝐔 𝐁𝐎𝐓
 ⚡ 𝐒𝐓𝐀𝐘 𝐀𝐂𝐓𝐈𝐕𝐄 • 𝐄𝐍𝐉𝐎𝐘`;
 
     // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
