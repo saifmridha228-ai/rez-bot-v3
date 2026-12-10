@@ -6,7 +6,7 @@ module.exports = {
   config: {
     name: "owner",
     version: "1.3.0",
-    author: "Sumon",
+    author: "Fahad",
     role: 0,
     shortDescription: "Owner information with image",
     category: "Information",
@@ -15,17 +15,17 @@ module.exports = {
 
   onStart: async function ({ api, event }) {
     const ownerText = `╭─ 👑 Oᴡɴᴇʀ Iɴғᴏ 👑 ─╮
-│ 👤 Nᴀᴍᴇ : ᴀʜᴍᴇᴅ Sᴜᴍᴏɴ 亗
-│ 🧸 Nɪᴄᴋ : Sᴜᴍᴏɴ
-│ 🎂 Aɢᴇ : 19+
+│ 👤 Nᴀᴍᴇ : ғᴀʜᴀᴅ ᴍʀɪᴅʜᴀ 亗
+│ 🧸 Nɪᴄᴋ : ғᴀʜᴀᴅ
+│ 🎂 Aɢᴇ : 96+
 │ 💘 Rᴇʟᴀᴛɪᴏɴ : Sɪɴɢʟᴇ
-│ 🎓 Pʀᴏғᴇssɪᴏɴ : Job
-│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 2024
-│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ᴍʏᴍᴇɴsɪɴɢʜ
+│ 🎓 Pʀᴏғᴇssɪᴏɴ : Ajaira
+│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 1288
+│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ʙʀᴀʜᴍᴀɴʙᴀʀɪᴀ
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
-│ 📘 Facebook : fb.com/AhmedSumon8790
-│ 💬 Messenger: m.me/61576385979018
-│ 📞 WhatsApp : wa.me/01615197003
+│ 📘 Facebook : fb.com/AzyxRez8790
+│ 💬 Messenger: m.me/61595280220384
+│ 📞 WhatsApp : wa.me/013********
 ╰────────────────╯`;
 
     try {
