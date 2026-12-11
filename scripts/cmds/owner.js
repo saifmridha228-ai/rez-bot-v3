@@ -19,8 +19,8 @@ module.exports = {
 │ 🧸 Nɪᴄᴋ : ғᴀʜᴀᴅ
 │ 🎂 Aɢᴇ : 96+
 │ 💘 Rᴇʟᴀᴛɪᴏɴ : Sɪɴɢʟᴇ
-│ 🎓 Pʀᴏғᴇssɪᴏɴ : Ajaira
-│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 2024
+│ 🎓 Pʀᴏғᴇssɪᴏɴ : Job
+│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 1280
 │ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ʙʀᴀʜᴍᴀɴʙᴀʀɪᴀ
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
 │ 📘 Facebook : fb.com/AzyxRez
@@ -33,7 +33,7 @@ module.exports = {
       const imgPath = path.join(cacheDir, "owner.png");
       if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir, { recursive: true });
 
-      const imgLink = "https://files.catbox.moe/cb6ahc.jpg";
+      const imgLink = "";
       const res = await axios.get(imgLink, { responseType: "arraybuffer" });
       fs.writeFileSync(imgPath, Buffer.from(res.data));
 
