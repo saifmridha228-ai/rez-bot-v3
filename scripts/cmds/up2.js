@@ -9,7 +9,7 @@ module.exports = {
     name: "uptime2",
     aliases: ["upt2", "up2"],
     version: "4.0",
-    author: "Sumon",
+    author: "Fahad",
     countDown: 15,
     role: 0,
     shortDescription: "Display bot uptime with random video",
