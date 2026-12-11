@@ -201,7 +201,7 @@ module.exports = {
       // ==========================================
 
       const dashboard = `
-╭─❒ ${bold("SHIZU BOT UPTIME")}
+╭─❒ ${bold("ISHUU BOT UPTIME")}
 │ 🕒 ${days}d ${hours}h ${minutes}m ${seconds}s
 ╰───────────────❒
 
