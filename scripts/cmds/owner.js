@@ -20,10 +20,10 @@ module.exports = {
 │ 🎂 Aɢᴇ : 96+
 │ 💘 Rᴇʟᴀᴛɪᴏɴ : Sɪɴɢʟᴇ
 │ 🎓 Pʀᴏғᴇssɪᴏɴ : Ajaira
-│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 1288
+│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : SSC - 2024
 │ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ʙʀᴀʜᴍᴀɴʙᴀʀɪᴀ
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
-│ 📘 Facebook : fb.com/AzyxRez8790
+│ 📘 Facebook : fb.com/AzyxRez
 │ 💬 Messenger: m.me/61595280220384
 │ 📞 WhatsApp : wa.me/013********
 ╰────────────────╯`;
