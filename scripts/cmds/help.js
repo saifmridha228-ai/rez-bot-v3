@@ -171,7 +171,7 @@ module.exports = {
 ┣━━━━━━━━━━━━━━━━━━━━━━┫
 ┃ ✦ Prefix  ➤ ${prefix}
 ┃ ✦ Total   ➤ ${totalCommands} Commands
-┃ ✦ Author  ➤ 𝐒𝐔𝐌𝐎𝐍
+┃ ✦ Author  ➤ 𝐅𝐀𝐇𝐀𝐃
 ┃ ✦ Version ➤ 7.0
 ┗━━━━━━━━━━━━━━━━━━━━━━┛
 
