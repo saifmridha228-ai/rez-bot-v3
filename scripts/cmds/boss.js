@@ -5,9 +5,9 @@ const path = require("path");
 module.exports = {
   config: {
     name: "boss",
-    aliases: ["owner", "sumon"],
+    aliases: ["owner", "fahad"],
     version: "1.0",
-    author: "Ahmed Sumon",
+    author: "Fahad Mridha",
     shortDescription: "Boss information",
     longDescription: "Shows boss information",
     category: "info",
@@ -18,15 +18,15 @@ module.exports = {
     const msg = ` ╭━━━━━━━━━━━━━━━━━━╮
 ┃ 👑 𝗕𝗢𝗦𝗦 𝗜𝗡𝗙𝗢
 ╰━━━━━━━━━━━━━━━━━━╯
-👤 𝗡𝗮𝗺𝗲 : 𝗔𝗵𝗺𝗲𝗱 𝗦𝘂𝗺𝗼𝗻
-📘 𝗙𝗮𝗰𝗲𝗯𝗼𝗼𝗸 : 𝗔𝗵𝗺𝗲𝗱 𝗦𝘂𝗺𝗼𝗻
-📸 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺 : @𝘀𝘂𝗺𝗼𝗻𝗮𝗵𝗺𝗲𝗱𝟳𝟴𝟵𝟬
-🎵 𝗧𝗶𝗸𝗧𝗼𝗸 : @𝗮𝗵𝗺𝗲𝗱_𝘀𝘂𝗺𝗼𝗻𝟲𝟳𝟰𝟵
-▶️ 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 : @𝗺𝗿𝘀𝘂𝗺𝗼𝗻𝟲𝟳𝟰𝟵
-👥 𝗚𝗖 𝗧𝗧 : @𝘇𝗲𝗻𝘃𝗼_𝗼𝗳𝗳𝗶𝗰𝗶𝗮𝗹
-💬 𝗪𝗵𝗮𝘁𝘀𝗔𝗽𝗽 : 𝟬𝟭𝟲𝟭𝟱𝟭𝟵𝟳𝟬𝟬𝟯
+👤 𝗡𝗮𝗺𝗲 : 𝗙𝗮𝗵𝗮𝗱 𝗠𝗿𝗶𝗱𝗵𝗮
+📘 𝗙𝗮𝗰𝗲𝗯𝗼𝗼𝗸 : 𝗔𝘇𝘆𝘅 𝗥𝗲𝘇
+📸 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺 : @𝗮𝘇𝘆𝘅𝗿𝗲𝘇
+🎵 𝗧𝗶𝗸𝗧𝗼𝗸 : @𝘃𝗼𝗶𝗰𝗲_𝗼𝗳_𝗳𝗮𝗵𝗮𝗱𝟮𝟱
+▶️ 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 : @𝗻𝗲𝗶
+👥 𝗚𝗖 𝗧𝗧 : @𝗻𝗲𝗶
+💬 𝗪𝗵𝗮𝘁𝘀𝗔𝗽𝗽 : 𝟬𝟭𝟯********
 ╭━━━━━━━━━━━━━━━━━━╮
-┃ 💙 𝗔𝗵𝗺𝗲𝗱 𝗦𝘂𝗺𝗼𝗻
+┃ 💙 𝗙𝗮𝗵𝗮𝗱 𝗠𝗿𝗶𝗱𝗵𝗮
 ┃ 👑 𝗕𝗼𝘀𝘀 𝗢𝗳 𝗧𝗵𝗲 𝗕𝗼𝘁
 ╰━━━━━━━━━━━━━━━━━━╯ `;
 
@@ -35,7 +35,7 @@ module.exports = {
       const videoPath = path.join(cacheDir, "boss.mp4");
       if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir, { recursive: true });
 
-      const videoLink = "https://files.catbox.moe/7gw4pu.mp4";
+      const videoLink = "";
 
       const res = await axios.get(videoLink, { responseType: "arraybuffer" });
       fs.writeFileSync(videoPath, Buffer.from(res.data));
