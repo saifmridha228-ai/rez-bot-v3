@@ -7,7 +7,7 @@ module.exports = {
     name: "boxinfo",
     aliases: ["groupinfo"],
     version: "2.2.0",
-    author: "Mᴏʜᴀᴍᴍᴀᴅ Aᴋᴀsʜ",
+    author: "Fᴀʜᴀᴅ Mʀɪᴅʜᴀ",
     role: 1,
     shortDescription: "Group info",
     category: "box chat",
@@ -43,7 +43,7 @@ Fᴇᴍᴀʟᴇ    : ${female}
 Aᴅᴍɪɴs    : ${info.adminIDs.length}
 Mᴇssᴀɢᴇs  : ${info.messageCount}
 
-— ᴀʜᴍᴇᴅ Sᴜᴍᴏɴ 亗`;
+— Fᴀʜᴀᴅ Mʀɪᴅʜᴀ 亗`;
 
     const send = () =>
       api.sendMessage(
